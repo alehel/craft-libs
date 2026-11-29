@@ -201,6 +201,8 @@ pub use craft_indd as indd;
 pub use craft_ipc as ipc;
 #[cfg(feature = "ipp")]
 pub use craft_ipp as ipp;
+#[cfg(feature = "iwork")]
+pub use craft_iwork as iwork;
 #[cfg(feature = "java-class")]
 pub use craft_java_class as java_class;
 #[cfg(feature = "jmap")]

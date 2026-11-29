@@ -1840,6 +1840,7 @@ dependencies = [
  "craft-indd",
  "craft-ipc",
  "craft-ipp",
+ "craft-iwork",
  "craft-java-class",
  "craft-jmap",
  "craft-jpeg",
@@ -3174,6 +3175,17 @@ dependencies = [
 [[package]]
 name = "craft-ipp"
 version = "0.1.0"
+
+[[package]]
+name = "craft-iwork"
+version = "0.1.0"
+dependencies = [
+ "craft-protobuf",
+ "craft-snappy",
+ "craft-zip",
+ "proptest",
+ "thiserror 2.0.21",
+]
 
 [[package]]
 name = "craft-java-class"

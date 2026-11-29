@@ -237,6 +237,7 @@ craft-shared-vec = { workspace = true, optional = true }
 craft-ease = { workspace = true, optional = true }
 craft-i18n-build = { workspace = true, optional = true }
 craft-pbr = { workspace = true, optional = true }
+craft-iwork = { workspace = true, optional = true }
 
 [features]
 ui = [
@@ -600,6 +601,8 @@ indd = ["dep:craft-indd"]
 ipc = ["dep:craft-ipc"]
 
 ipp = ["dep:craft-ipp"]
+
+iwork = ["dep:craft-iwork"]
 
 java-class = ["dep:craft-java-class"]
 
